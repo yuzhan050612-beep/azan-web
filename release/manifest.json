@@ -1,7 +1,7 @@
 {
   "format": "tar.gz",
-  "source_commit": "8a91868e801be6a36d057b722337e0220fd6128f",
-  "files": 1017,
+  "source_commit": "3f34b2d4477933d8e9f537a37e7e06a0d90b24c6",
+  "files": 1049,
   "parts": [
     {
       "file": "portfolio.tar.gz.part000",
@@ -423,6 +423,22 @@
         "dist/assets/previews/rider-safety-9edb4281cedd-1600.webp",
         "dist/assets/previews/rider-safety-9edb4281cedd-960.webp"
       ]
+    },
+    {
+      "source_commit": "3f34b2d4477933d8e9f537a37e7e06a0d90b24c6",
+      "parts": [
+        {
+          "file": "portfolio-update-3f34b2d44779.tar.gz.part000",
+          "bytes": 8388608,
+          "sha256": "dd4f855735345634aa1736f8e9a0ba310645a83291dacbd42a9d3d7957700210"
+        },
+        {
+          "file": "portfolio-update-3f34b2d44779.tar.gz.part001",
+          "bytes": 684217,
+          "sha256": "4c7994a1eb12f27acfa77672673c0e16e9dfed9119c6603e08c33101f12a5196"
+        }
+      ],
+      "removed": []
     }
   ]
 }
