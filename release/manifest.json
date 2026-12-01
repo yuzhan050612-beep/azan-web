@@ -1,7 +1,7 @@
 {
   "format": "tar.gz",
-  "source_commit": "3f34b2d4477933d8e9f537a37e7e06a0d90b24c6",
-  "files": 1049,
+  "source_commit": "eda194d5ff1cf3c691c2aab9613def467bc474b4",
+  "files": 1050,
   "parts": [
     {
       "file": "portfolio.tar.gz.part000",
@@ -436,6 +436,17 @@
           "file": "portfolio-update-3f34b2d44779.tar.gz.part001",
           "bytes": 684217,
           "sha256": "4c7994a1eb12f27acfa77672673c0e16e9dfed9119c6603e08c33101f12a5196"
+        }
+      ],
+      "removed": []
+    },
+    {
+      "source_commit": "eda194d5ff1cf3c691c2aab9613def467bc474b4",
+      "parts": [
+        {
+          "file": "portfolio-update-eda194d5ff1c.tar.gz.part000",
+          "bytes": 37092,
+          "sha256": "1fd17ff1f028417dd6234cf07c15589b5b3ea69ed102af8f08aef526b1b9fda7"
         }
       ],
       "removed": []
